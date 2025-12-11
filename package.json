@@ -1,0 +1,39 @@
+{
+  "name": "ai402",
+  "version": "1.0.0",
+  "description": "Official SDK for AI402 - Generative AI API",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["ai402", "ai", "image-generation", "video-generation", "tts", "solana"],
+  "author": "AI402",
+  "license": "MIT",
+  "homepage": "https://ai402.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ai402/ai402-sdk"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.91.0",
+    "bs58": "^5.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
